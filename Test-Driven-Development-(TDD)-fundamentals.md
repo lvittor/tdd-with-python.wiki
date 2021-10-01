@@ -1,4 +1,4 @@
-# Test-driven development (TDD) fundamentals
+# Test Driven Development (TDD) fundamentals
 
 > *"**In TDD, the tests are written from the perspective of a class's public interface**. They focus on the class's behavior, not its implementation. Programmers write each test before the corresponding production code. This focuses their attention on <ins>creating interfaces that are easy to use rather than easy to implement</ins>, which improves the design of the interface."*
 > — <cite>[The Art of Agile Development by James Shore and Shane Warden](https://www.jamesshore.com/v2/books/aoad1/test_driven_development)</cite>
