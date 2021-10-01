@@ -15,7 +15,7 @@ This is the hardest part of the **TDD** cycle because the concept of tests drivi
 
 Imagine what behavior you want your code to have, then think of a small increment. Next, think of a test that will fail unless that behavior is present.
 
-### Step 2: Wirte a test
+### Step 2: Write a test
 
 Now write the test. Write only enough code for the current increment of behavior. If it takes more, just try for a smaller increment next time.
 
