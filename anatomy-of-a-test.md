@@ -6,9 +6,7 @@ In the simplest terms, a test is meant to look at the result of a particular beh
 
 You can think of a test as being broken down into four steps:
 
-    ┌───────┐   ┌─────┐   ┌──────┐   ┌───────┐
-    │Arrange├──►│ Act ├──►│Assert├──►│Cleanup│
-    └───────┘   └─────┘   └──────┘   └───────┘
+![AAAC](images/aaac.png)
 
 1. **Arrange**: is where the testing conditions are set.
 
