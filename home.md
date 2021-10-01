@@ -7,10 +7,10 @@ In this college asignment for [72.35] Software Engineering @ <a href="https://ww
 The objective of this wiki is to easily get up to speed with `TDD` and learn how you can easily set up and use this development method.
 
 <div align="center">
-<a href="home.md">
+<a href="https://github.com/lvittor/tdd-with-python/wiki">
 Back: Home
 </a> |
-<a href="anatomy-of-a-test.md">
+<a href="https://github.com/lvittor/tdd-with-python/wiki/anatomy-of-a-test">
 Next: Anatomy of a test
 </a>
 <br>
