@@ -23,7 +23,7 @@ Now write the test. Write only enough code for the current increment of behavior
 
 The saying is, *"Don't write any production code unless you have a failing test."*
 
-So, write just enough production code to get the test to pass. Don't worry about wrting clean code, just do what you need to do to make the test pass.
+So, write just enough production code to get the test to pass. Don't worry about writing clean code, just do what you need to do to make the test pass.
 
 ### Step 4: Refactor
 
