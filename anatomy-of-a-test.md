@@ -43,7 +43,7 @@ As with writing code in general, coming up with good and clean test code takes g
 
 - [The Practical Test Pyramid](https://martinfowler.com/articles/practical-test-pyramid.html)
 - [The Art of Unit Testing](https://livebook.manning.com/book/the-art-of-unit-testing-second-edition/chapter-1/15)
-- [Unit Test](https://www.martinfowler.com/bliki/UnitTest.html)
+- [Unit Test by Martin Fowler](https://www.martinfowler.com/bliki/UnitTest.html)
 
 <div align="center">
 <a href="https://github.com/lvittor/tdd-with-python/wiki">
