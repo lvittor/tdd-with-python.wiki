@@ -13,7 +13,7 @@ With that said, let's see what unittest is as we do our first iterations using T
 <a href="https://github.com/lvittor/tdd-with-python/wiki/Test-Driven-Development-(TDD)-fundamentals">
 Back: Test Driven Development (TDD) fundamentals
 </a> |
-<a href="https://github.com/lvittor/tdd-with-python/wiki/a-brief-introduction-of-the-case-study">
+<a href="https://github.com/lvittor/tdd-with-python/wiki/Unittest-The-Python-builtin-library-for-unit-testing">
 Next: Unittest: The Python builtin library for unit testing
 </a>
 <br>
