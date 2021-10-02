@@ -49,8 +49,8 @@ As with writing code in general, coming up with good and clean test code takes g
 <a href="https://github.com/lvittor/tdd-with-python/wiki">
 Back: Home
 </a> |
-<a href="https://github.com/lvittor/tdd-with-python/wiki/tdd">
-Next: Test Driven Development fundamentals
+<a href="https://github.com/lvittor/tdd-with-python/wiki/Test-Driven-Development-(TDD)-fundamentals">
+Next: Test Driven Development (TDD) fundamentals
 </a>
 <br>
 <a href="https://github.com/BraveJero">@BraveJero</a>

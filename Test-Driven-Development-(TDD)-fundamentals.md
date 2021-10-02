@@ -31,7 +31,7 @@ For each problem you see, refactor the code to fix it. Work in a series of very 
 
 ### Step 5: Iterate
 
-Each time you finish the **TDD** cycle, you add a tiny bit of well-tested, clean code. 
+Each time you finish the **TDD** cycle, you add a tiny bit of well-tested, clean code.
 
 The key to success with **TDD** is small increments.
 
@@ -39,3 +39,19 @@ The key to success with **TDD** is small increments.
 
 - [The Art of Agile Development: Test-Driven Development](https://www.jamesshore.com/v2/books/aoad1/test_driven_development)
 - [Test Driven Development](https://www.martinfowler.com/bliki/TestDrivenDevelopment.html)
+
+<div align="center">
+<a href="https://github.com/lvittor/tdd-with-python/wiki/anatomy-of-a-test">
+Back: Anatomy of a test
+</a> |
+<a href="https://github.com/lvittor/tdd-with-python/wiki/a-brief-introduction-of-the-case-study">
+Next: A brief introduction of the case study
+</a>
+<br>
+<a href="https://github.com/BraveJero">@BraveJero</a>
+<a href="https://github.com/festevezz">@festevezz</a>
+<a href="https://github.com/lvittor">@lvittor</a>
+<a href="https://github.com/mbartellini">@mbartellini</a>
+<a href="https://github.com/Ezequiel-Rodriguez ">@Ezequiel-Rodriguez</a>
+<a href="https://github.com/juani-garcia ">@juani-garcia</a>
+</div>
