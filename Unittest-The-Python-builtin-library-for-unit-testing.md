@@ -383,17 +383,17 @@ The run() method is not usually invoked, we rather create a TestRunner class and
 
 ### Loading and running tests
 
-When developing a **TestSuite** a **TestLoader** is used to _load_ the tests on to the suite. The **unittest** module already has a **unittest.defaultTestLoader** that you can use, but in these examples we do use a custom one to show how it can be done. 
+When developing a **TestSuite**, a **TestLoader** is used to _load_ the tests on to the suite. The **unittest** module already has a **unittest.defaultTestLoader** that you can use, but in these examples we do use a custom one to show how it can be done. 
 
-The **TestLoader** class has a few attributes that become very helpful fot TDD. The most used one is,
+The **TestLoader** class has a few attributes that become very helpful for TDD. The most used one is,
 
 - errors: Here you can find information about any non-fatal errors that occurred while loading the tests. 
 
-> The **TestLoader** class has many methods that exceed the reach of this wiki, so we encourage you to read them from <a href="https://docs.python.org/3/library/unittest.html#loading-and-running-tests">here</a>
+> The **TestLoader** class has many methods that exceed the reach of this wiki, so we encourage you to read them from <a href="https://docs.python.org/3/library/unittest.html#loading-and-running-tests">here</a>.
 
 ### Class and Module Fixtures
 
-**TestSuite** has Class and Module level [fixtures](https://en.wikipedia.org/wiki/Test_fixture) this assures the programmer that he has the ability to set up and tear down all the data needed for each collection of tests.
+**TestSuite** has Class and Module level [fixtures](https://en.wikipedia.org/wiki/Test_fixture). This assures the programmer that they have the ability to set up and tear down all the data needed for each collection of tests.
 
 For example, when we do setUp the data in these example we do something like this:
 
@@ -410,11 +410,11 @@ class TestCircle(unittest.TestCase):
 ...
 ```
 
-We do not use the **tearDown** or **tearDownClass** methods here because pythons own trash collector can handle the things we created, but if we were interacting with a *DB* or an *API* you should tear down what you have built.
+We do not use the **tearDown** or **tearDownClass** methods here because python's own trash collector can handle the things we created, but if we were interacting with a *DB* or an *API* you should tear down what you have built.
 
 ### Signal Handling
 
-Finally, **unittest** has the means to handle and catch signals, signals are rarely used and can be avoided most of the time. But, if you wished to use them, you could use the methods explained [here](https://docs.python.org/3/library/unittest.html#signal-handling)
+Finally, **unittest** has the means to handle and catch signals even though they are rarely used and can be avoided most of the time. But, if you wished to use them, you could use the methods explained [here](https://docs.python.org/3/library/unittest.html#signal-handling).
 
 <div align="center">
 <a href="https://github.com/lvittor/tdd-with-python/wiki/a-brief-introduction-of-the-case-study">
