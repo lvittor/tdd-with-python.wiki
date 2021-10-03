@@ -21,7 +21,7 @@ When comparing **unittest** vs **pytest**, the community recommends pytest for m
 
 ### Cons
 
-* Compatibility issures with other testing frameworks
+* Compatibility issues with other testing frameworks
 
 ## Unittest
 
