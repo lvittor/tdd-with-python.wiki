@@ -29,7 +29,7 @@ So, our project would look similar to:
         __init__.py
         test_point.py
 
-### Red step: write a test and watch it fail
+<h3><span style="color:red">Red step: write a test and watch it fail</span></h3>
 
 Now, let's write the first tests for the properties we want from the **Point** class:
 
@@ -86,7 +86,7 @@ Ran 2 tests in 0.001s
 FAILED (errors=2)
 ```
 
-### Green step: write just enough production code to get the test to pass
+<h3><span style="color:green">Green step: write just enough production code to get the test to pass</span></h3>
 
 Now, we add the methods required to pass the tests:
 
@@ -118,7 +118,7 @@ OK
 
 ```
 
-### Blue step: refactor the code to fix it
+<h3><span style="color:blue">Blue step: refactor the code to fix it</span></h3>
 
 Now, we refactor the code:
 
@@ -356,7 +356,65 @@ When there are very small differences among your tests, for instance some parame
 
 ### Grouping tests
 
+As you develop multiple tests and work on your project, we would like to avoid executing things like:
+
+```bash
+python -m unittest test_1.py test_2.py test_3.py ... test_n.py
+```
+
+So the class **TestSuite** is used to represent an aggregation of individual test cases and other test suites. 
+
+> A *Test suite* is a collection of test cases.
+
+Given a **TestSuite** you can add individual tests or other test suites to it with the following methods:
+
+<table>
+  <tr><th>Method</th></tr>
+  <tr><td><code>addTest(test)</code> Add a TestCase or TestSuite to the suite. </td></tr>
+  <tr><td><code>addTests(tests)</code>  Add all the tests from an iterable of TestCase and TestSuite instances. </td></tr>
+  <tr><th>TestSuite shares the following methods with TestCase</th></tr>
+  <tr><td><code>run(result)</code> Run the tests associated with this suite, collecting the result into the test result object passed as result. Note that unlike TestCase.run(), TestSuite.run() requires the result object to be passed in.
+</td></tr>
+  <tr><td><code>debug()</code> Run the tests associated with this suite without collecting the result. </td></tr>
+  <tr><td><code>countTestCases()</code>  Return the number of tests represented by this test object, including all individual tests and sub-suites. </td></tr>
+</table>
+
+The run() method is not usually invoked, we rather create a TestRunner class and run the suite from there, as seen in the **Organizing test code** example.
+
 ### Loading and running tests
+
+When developing a **TestSuite**, a **TestLoader** is used to _load_ the tests on to the suite. The **unittest** module already has a **unittest.defaultTestLoader** that you can use, but in these examples we do use a custom one to show how it can be done. 
+
+The **TestLoader** class has a few attributes that become very helpful for TDD. The most used one is,
+
+- errors: Here you can find information about any non-fatal errors that occurred while loading the tests. 
+
+> The **TestLoader** class has many methods that exceed the reach of this wiki, so we encourage you to read them from <a href="https://docs.python.org/3/library/unittest.html#loading-and-running-tests">here</a>.
+
+### Class and Module Fixtures
+
+**TestSuite** has Class and Module level [fixtures](https://en.wikipedia.org/wiki/Test_fixture). This assures the programmer that they have the ability to set up and tear down all the data needed for each collection of tests.
+
+For example, when we do setUp the data in these example we do something like this:
+
+```python 
+# tests/test_circle.py
+
+...
+
+class TestCircle(unittest.TestCase):
+
+    def setUp(self):
+        self.circle = Circle(Point(0.0, 0.0), 2.3)
+        
+...
+```
+
+We do not use the **tearDown** or **tearDownClass** methods here because python's own trash collector can handle the things we created, but if we were interacting with a *DB* or an *API* you should tear down what you have built.
+
+### Signal Handling
+
+Finally, **unittest** has the means to handle and catch signals even though they are rarely used and can be avoided most of the time. But, if you wished to use them, you could use the methods explained [here](https://docs.python.org/3/library/unittest.html#signal-handling).
 
 <div align="center">
 <a href="https://github.com/lvittor/tdd-with-python/wiki/a-brief-introduction-of-the-case-study">
