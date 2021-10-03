@@ -29,7 +29,7 @@ So, our project would look similar to:
         __init__.py
         test_point.py
 
-<h3><span style="color:Tomato">Red step: write a test and watch it fail</span></h3>
+<h3><span style="color:red">Red step: write a test and watch it fail</span></h3>
 
 Now, let's write the first tests for the properties we want from the **Point** class:
 
@@ -86,7 +86,7 @@ Ran 2 tests in 0.001s
 FAILED (errors=2)
 ```
 
-<h3><span style="color:MediumSeaGreen">Green step: write just enough production code to get the test to pass</span></h3>
+<h3><span style="color:green">Green step: write just enough production code to get the test to pass</span></h3>
 
 Now, we add the methods required to pass the tests:
 
@@ -118,7 +118,7 @@ OK
 
 ```
 
-<h3><span style="color:SlateBlue">Blue step: refactor the code to fix it</span></h3>
+<h3><span style="color:blue">Blue step: refactor the code to fix it</span></h3>
 
 Now, we refactor the code:
 
