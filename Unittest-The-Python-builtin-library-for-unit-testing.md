@@ -2,7 +2,7 @@
 
 The [unittest](https://docs.python.org/3/library/unittest.html) unit testing framework was originally inspired by [JUnit](https://junit.org/junit5/docs/current/user-guide/) and has a similar flavor as major unit testing frameworks in other languages.
 
-## The four pilars of unittest
+## The four pillars of unittest
 
 [Unittest](https://docs.python.org/3/library/unittest.html) supports some important testing concepts:
 
@@ -18,7 +18,7 @@ The [unittest](https://docs.python.org/3/library/unittest.html) unit testing fra
 
 As we saw in [A brief introduction of the case study](https://github.com/lvittor/tdd-with-python/wiki/a-brief-introduction-of-the-case-study), we have a class called **Point** that will help us to represent the points of the figures that we are going to create. So let's start by writing the necessary tests that we want the **Point** class to implement.
 
-First of all, we are going to create two files: `test_point.py` (where we define what properties we want the **Point** class to have) and `Point.py` (where we will implement those properties.
+First of all, we are going to create two files: `test_point.py` (where we define what properties we want the **Point** class to have) and `Point.py` (where we will implement those properties).
 
 So, our project would look similar to:
 
@@ -194,7 +194,7 @@ For test discovery all test modules must be importable from the top
 level directory of the project.
 ```
 
-### Organazing test code
+### Organizing test code
 
 The basic building blocks of unit testing are test cases — single scenarios that must be set up and checked for correctness.  In **unittest**, test cases are represented by **unittest.TestCase** instances.
 
@@ -344,7 +344,7 @@ When there are very small differences among your tests, for instance some parame
   <tr><td><code>assertDictEqual(a, b, msg=None)</code></td></tr>
 </table>
 
-#### Exeptions and warnings
+#### Exceptions and warnings
 
 <table>
   <tr><th>Method</th></tr>

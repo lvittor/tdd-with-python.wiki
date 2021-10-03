@@ -5,7 +5,7 @@
 
 ## Four steps of TDD
 
-In simple termns, in **TDD** you write your unit test first, watch it fail, and then implement code changes until the test passes.
+In simple terms, in **TDD** you write your unit test first, watch it fail, and then implement code changes until the test passes.
 
 ![tdd](images/tdd.png)
 
