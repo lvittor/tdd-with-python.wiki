@@ -4,8 +4,8 @@ In this chapter, we will work with a set of classes that represent geometric fig
 
 At the end of the iterations proposed by **TDD**, our class diagram would look something like this:
 
-![Point](images/point.png)
-![UML](images/uml.png)
+<p align="center">![Point](images/point.png)</p>
+<p align="center">![UML](images/uml.png)</p>
 
 With that said, let's see what unittest is as we do our first iterations using TDD.
 
