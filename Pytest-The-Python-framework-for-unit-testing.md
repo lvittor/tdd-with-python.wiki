@@ -377,7 +377,7 @@ With this example, we can further delve into some features pytest provides.
 ### Assertions
 
 Firstly, we can observe the absence of different assert methods. Thanks to pytest’s detailed assertion introspection, only plain assert statements are needed, simplifying the workflow by allowing you to use Python's [`assert`](www.tutorialspoint.com/python/assertions_in_python.html) keyword directly. No imports or classes, you don’t need to learn or remember all the different self.assert* methods in unittest, either. If you can write an expression that you expect to evaluate to True, then pytest will test it for you.
-What pytest provides is insight into the assert execution without the need to use different assert methods. If we were to change the previous example with the following code:
+What pytest provides is insight into the `assert` execution without the need to use different assert methods. If we were to change the previous example with the following code:
 
 ```python
 # test_point.py
