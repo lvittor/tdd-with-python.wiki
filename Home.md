@@ -6,30 +6,35 @@ In this college assignment for [72.35] Software Engineering @ <a href="https://w
 
 The objective of this wiki is to easily get up to speed with **TDD** and learn how you can easily set up and use this development method.
 
-## Contents
+# Contents
 
-### Introduction
+## [[Home]]
+
+## Introduction
 
 * [[Anatomy of a test]]
 * [[Test Driven Development (TDD) fundamentals]]
 
-### Unit testing with python
+## Unit testing with python
 
 * [[A brief introduction of the case study]]
 
-#### Unittest
+## Unittest
 
 * [[Unittest The Python builtin library for unit testing]]
 
-#### Pytest
+## Pytest
 
-#### Pytest vs Unittest
+* [[Pytest The Python framework for unit testing]]
+
+## Pytest vs Unittest
 
 * [[Pytest vs Unittest]]
 
-#### Other libraries
+## Other libraries
 
 * [[Other libraries]]
+
 
 <div align="center">
 <a href="https://github.com/lvittor/tdd-with-python/wiki">
@@ -38,11 +43,4 @@ Back: Home
 <a href="https://github.com/lvittor/tdd-with-python/wiki/anatomy-of-a-test">
 Next: Anatomy of a test
 </a>
-<br>
-<a href="https://github.com/BraveJero">@BraveJero</a>
-<a href="https://github.com/festevezz">@festevezz</a>
-<a href="https://github.com/lvittor">@lvittor</a>
-<a href="https://github.com/mbartellini">@mbartellini</a>
-<a href="https://github.com/Ezequiel-Rodriguez ">@Ezequiel-Rodriguez</a>
-<a href="https://github.com/juani-garcia ">@juani-garcia</a>
 </div>
