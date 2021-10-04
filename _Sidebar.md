@@ -7,7 +7,7 @@
 * [[Anatomy of a test]]
 * [[Test Driven Development (TDD) fundamentals]]
 
-## Unit testing with python
+## Unit-testing with python
 
 * [[A brief introduction of the case study]]
 

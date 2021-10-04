@@ -158,10 +158,14 @@ For practical purposes we are not going to show all the iterations to make the c
 
 For a list of all the command-line options:
 
-```bash
-$ python -m unittest -h
+<details>
+    <summary>
+        <code>
+        $ python -m unittest -h
+        </code>
+    </summary>
+    <pre>
 Usage: python -m unittest [options] [tests]
-
 Options:
   -h, --help       Show this message
   -v, --verbose    Verbose output
@@ -192,7 +196,8 @@ Options:
 
 For test discovery all test modules must be importable from the top
 level directory of the project.
-```
+    </pre>
+</details>
 
 ### Organizing test code
 
