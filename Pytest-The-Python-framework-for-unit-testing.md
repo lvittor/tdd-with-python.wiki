@@ -478,5 +478,4 @@ Back: Unittest: The Python builtin library for unit testing
 <a href="https://github.com/lvittor/tdd-with-python/wiki/pytest-vs-unittest">
 Next: Pytest vs Unittest
 </a>
-
 </div>
