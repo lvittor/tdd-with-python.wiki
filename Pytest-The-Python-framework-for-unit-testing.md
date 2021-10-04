@@ -657,6 +657,22 @@ Pytest also provides the option to define custom marks, and can be given their o
 By default, pytest searchs for all `test_*.py` and `*_test.py` files inside the current directory or recursively in its children directories.
 A `testpaths` variable can also be configured or passed as an argument.
 Inside those files, pytest will run all test prefixed functions outside of classes and those inside Test prefixed classes.
+
+```python
+# alternative to test_point.py
+class TestPoint:
+    @pytest.fixture(autouse=True)
+    def setup(request):
+        point = Point(3.0, 4.0)
+        yield point
+
+    def test_get_x(self):
+        assert setup.get_x() == 3.0
+
+    def test_get_y(self):
+        assert setup.get_y() == 4.0
+```
+
 Tests can be grouped in a class to:
 * Help with test organization
 * Define fixtures with class scope
