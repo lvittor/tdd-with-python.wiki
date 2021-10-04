@@ -1,4 +1,4 @@
-# Pytest: The Python framework for unit testing
+ # Pytest: The Python framework for unit testing
 
 [Pytest](https://docs.pytest.org/en/6.2.x/contents.html) is a framework that makes building simple and scalable tests easy. Tests are expressive and readable—no boilerplate code required. 
 
@@ -10,7 +10,7 @@ We'll be using the same files stated in [A brief introduction of the case study]
 
 ### Command-Line interface
 
-For a list of all the command-line options:
+For a list of all the command-line options: <!-- Podriamos remplazar esto por "*To* get a list of all the command line options:" y solo metemo el comando -->
 
 ```console
 $ pytest -h
@@ -470,3 +470,19 @@ def test_is(setup):
 The arguments passed to the first fixture, configure its scope and parameters received. In some tests, we can encounter significant time delays by repeatedly instancing the same object (for example, if a connection to a server is needed). This can be avoided if we alter the scope parameter. In the example, the same instance will be shared by all the test functions inside the module, resulting in a time improvement. However, we should be wary of the instance changing across tests. The available scopes are `function`, `class`, `module`, `package` and `session`.
 
 We can also see that fixtures can request other fixtures and multiple at once.
+
+<div align="center">
+<a href="https://github.com/lvittor/tdd-with-python/wiki/unittest-the-python-builtin-library-for-unit-testing">
+Back: Unittest
+</a> |
+<a href="https://github.com/lvittor/tdd-with-python/wiki/pytest-vs-unittest">
+Next: Pytest vs unittest
+</a>
+<br>
+<a href="https://github.com/BraveJero">@BraveJero</a>
+<a href="https://github.com/festevezz">@festevezz</a>
+<a href="https://github.com/lvittor">@lvittor</a>
+<a href="https://github.com/mbartellini">@mbartellini</a>
+<a href="https://github.com/Ezequiel-Rodriguez ">@Ezequiel-Rodriguez</a>
+<a href="https://github.com/juani-garcia ">@juani-garcia</a>
+</div>
