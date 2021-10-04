@@ -1,5 +1,7 @@
 # Contents
 
+[[Home]]
+
 ## Introduction
 
 * [[Anatomy of a test]]
