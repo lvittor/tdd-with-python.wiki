@@ -619,21 +619,6 @@ Lets map the dependencies:
 
 Pytest offers a list of decorators which can be used to apply meta data to test functions. Among them we can find:
 
-* `@pytest.mark.filterwarnings(filter)`
-  Example:
-  ```python
-  @pytest.mark.filterwarnings("ignore:.*usage will be deprecated.*:DeprecationWarning")
-    def test():
-    ...
-  ```
-* `@pytest.mark.parametrize(...)`
-  Example:
-  ```python
-    @pytest.mark.parametrize("test_input,expected", [("3+5", 8), ("2+4", 6), ("6*9", 42)])
-    def test_eval(test_input, expected):
-        assert eval(test_input) == expected
-  ```
-  
 * `@pytest.mark.skip(*, reason=None)`
 
 * `@pytest.mark.skipIf(condition, * reason=None)`
@@ -646,9 +631,27 @@ Pytest offers a list of decorators which can be used to apply meta data to test 
     ...
   ```
 
+* `@pytest.mark.xfail(condition=None, *, reason=None, raises=None, run=True, strict=False)`
+
 * `@pytest.mark.usefixtures(*names)`
 
-* `@pytest.mark.xfail(condition=None, *, reason=None, raises=None, run=True, strict=False)`
+* `@pytest.mark.filterwarnings(filter)`
+  Example:
+  ```python
+  @pytest.mark.filterwarnings("ignore:.*usage will be deprecated.*:DeprecationWarning")
+    def test():
+    ...
+  ```
+
+* `@pytest.mark.parametrize(...)`
+  Example:
+  ```python
+    @pytest.mark.parametrize("test_input,expected", [("3+5", 8), ("2+4", 6), ("6*9", 42)])
+    def test_eval(test_input, expected):
+        assert eval(test_input) == expected
+  ```
+
+
 
 Pytest also provides the option to define custom marks, and can be given their own behaviour. In [this link](https://docs.pytest.org/en/6.2.x/reference.html#custom-marks) you can find more information.
 
