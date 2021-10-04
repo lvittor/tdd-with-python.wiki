@@ -366,11 +366,11 @@ tests/test_point.py ............                                                
 ======================================== 12 passed in 0.03s ========================================
 ```
 
-With this example, we can further delve into some of the features pytest provides.
+With this example, we can further delve into some features pytest provides.
 
 ### Assertions
 
-Firstly, we can observe the absence of different assert methods. Thanks to pytest’s detailed assertion introspection, only plain assert statements are needed, simplifying the workflow by allowing you to use Python's `assert` keyword directly. No imports or classes, you don’t need to learn or remember all the different self.assert* methods in unittest, either. If you can write an expression that you expect to evaluate to True, then pytest will test it for you.
+Firstly, we can observe the absence of different assert methods. Thanks to pytest’s detailed assertion introspection, only plain assert statements are needed, simplifying the workflow by allowing you to use Python's [`assert`](www.tutorialspoint.com/python/assertions_in_python.html) keyword directly. No imports or classes, you don’t need to learn or remember all the different self.assert* methods in unittest, either. If you can write an expression that you expect to evaluate to True, then pytest will test it for you.
 What pytest provides is insight into the assert execution without the need to use different assert methods. If we were to change the previous example with the following code:
 
 ```python
@@ -423,7 +423,7 @@ Where we can easily read more information about what caused the assertion to fai
 
 ### Pytest fixtures
 
-As in unittest, we can setup up the arrange step with a set of fixtures. In the previous example, we saw a function preceeded by the `@pytest.fixture` decorator. With this, we can then use the function (setup in our case) as an argument of a test function. By default, setup is instanced once for every test function, to ensure clean starting conditions.
+As in unittest, we can set up the arrange step with a set of fixtures. In the previous example, we saw a function preceded by the `@pytest.fixture` decorator. With this, we can then use the function (setup in our case) as an argument of a test function. By default, setup is instanced once for every test function, to ensure clean starting conditions.
 
 Let's see what else this feature has to offer:
 
@@ -473,16 +473,10 @@ We can also see that fixtures can request other fixtures and multiple at once.
 
 <div align="center">
 <a href="https://github.com/lvittor/tdd-with-python/wiki/unittest-the-python-builtin-library-for-unit-testing">
-Back: Unittest
+Back: Unittest: The Python builtin library for unit testing
 </a> |
 <a href="https://github.com/lvittor/tdd-with-python/wiki/pytest-vs-unittest">
-Next: Pytest vs unittest
+Next: Pytest vs Unittest
 </a>
-<br>
-<a href="https://github.com/BraveJero">@BraveJero</a>
-<a href="https://github.com/festevezz">@festevezz</a>
-<a href="https://github.com/lvittor">@lvittor</a>
-<a href="https://github.com/mbartellini">@mbartellini</a>
-<a href="https://github.com/Ezequiel-Rodriguez ">@Ezequiel-Rodriguez</a>
-<a href="https://github.com/juani-garcia ">@juani-garcia</a>
+
 </div>

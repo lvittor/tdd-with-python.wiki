@@ -43,3 +43,12 @@ When comparing **unittest** vs **pytest**, the community recommends pytest for m
 ## References
 
 * [Pytest vs unittest](https://www.slant.co/versus/9148/9149/~unittest_vs_pytest)
+
+<div align="center">
+<a href="https://github.com/lvittor/tdd-with-python/wiki/Pytest-The-Python-framework-for-unit-testing">
+Back: Pytest: The Python framework for unit testing
+</a> |
+<a href="https://github.com/lvittor/tdd-with-python/wiki/Other-libraries">
+Next: Other Libraries
+</a>
+</div>

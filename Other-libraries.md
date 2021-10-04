@@ -15,3 +15,9 @@ Hypothesis is a Python library for creating unit tests. It works by tweaking the
 Hypothesis however works differently. Instead of you having to set up the data, the test will run over a set of data matching a series of specifications. This is particularlly powerful for testing edge cases that otherwise you would not have even imagined that could occur.
 
 [Hypothesis docs](https://hypothesis.readthedocs.io/en/latest/)
+
+<div align="center">
+<a href="https://github.com/lvittor/tdd-with-python/wiki/Pytest-vs-Unittest">
+Back: Pytest vs Unittest
+</a>
+</div>
