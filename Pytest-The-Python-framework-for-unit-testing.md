@@ -557,7 +557,7 @@ And expect to get a list `["a"]`.
 
 #### Fixtures of the same order execute based on dependencies
 
-When a fixture requests another fixture, the other fixture is executed first. So if fixture `a` requests fixture `b`, fixture `b` will execute first, because `a` depends on `b` and can’t operate without it. Even if a doesn’t need the result of `b`, it can still request `b` if it needs to make sure it is executed after `b`.
+When a fixture requests another fixture, the other fixture is executed first. So if fixture `a` requests fixture `b`, fixture `b` will execute first, because `a` depends on `b` and can’t operate without it. Even if `a` doesn’t need the result of `b`, it can still request `b` if it needs to make sure it is executed after `b`.
 
 For example: 
 
@@ -650,8 +650,17 @@ Pytest offers a list of decorators which can be used to apply meta data to test 
 
 * `@pytest.mark.xfail(condition=None, *, reason=None, raises=None, run=True, strict=False)`
 
-Pytest also provides the option to define your own marks, 
+Pytest also provides the option to define custom marks, and can be given their own behaviour. In [this link](https://docs.pytest.org/en/6.2.x/reference.html#custom-marks) you can find more information.
 
+### Grouping tests
+
+By default, pytest searchs for all `test_*.py` and `*_test.py` files inside the current directory or recursively in its children directories.
+A `testpaths` variable can also be configured or passed as an argument.
+Inside those files, pytest will run all test prefixed functions outside of classes and those inside Test prefixed classes.
+Tests can be grouped in a class to:
+* Help with test organization
+* Define fixtures with class scope
+* Apply marks at a class level and consequently to all test functions
 
 
 
