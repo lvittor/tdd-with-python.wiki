@@ -1,5 +1,3 @@
-# Other Libraries
-
 ## Nox
 
 Nox is a command-line tool that automates testing in multiple Python environments, similar to [tox](https://pip.readthedocs.org/) with the difference that Nox's configuration file is written in Python as well.

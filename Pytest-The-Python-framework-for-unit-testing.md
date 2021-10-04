@@ -1,5 +1,3 @@
- # Pytest: The Python framework for unit testing
-
 [Pytest](https://docs.pytest.org/en/6.2.x/contents.html) is a framework that makes building simple and scalable tests easy. Tests are expressive and readable—no boilerplate code required. 
 
 ## Getting started with pytest
@@ -473,7 +471,9 @@ def test_is(setup):
     assert isinstance(setup, Point)
 ```
 
-The arguments passed to the first fixture, configure its scope and parameters received. But, here we have a problem. We can clearly see that `setup` and `set_origin` are called multiple times during the whole module, but having different instances of Point would not make much sense in this scenario. This can be avoided if we alter the scope parameter.
+The arguments passed to the first fixture, configure its scope and parameters received. 
+
+But, here we have a problem. We can clearly see that `setup` and `set_origin` are called multiple times during the whole module, but having different instances of Point would not make much sense in this scenario. This can be avoided if we alter the scope parameter.
 
 ### Fixture scopes
 
@@ -615,7 +615,45 @@ Lets map the dependencies:
     <img src="https://docs.pytest.org/en/6.2.x/_images/test_fixtures_order_dependencies.svg" alt="Fixture dependencies">
 </div>
 
-Holaaa
+### Marks
+
+Pytest offers a list of decorators which can be used to apply meta data to test functions. Among them we can find:
+
+* `@pytest.mark.filterwarnings(filter)`
+  Example:
+  ```python
+  @pytest.mark.filterwarnings("ignore:.*usage will be deprecated.*:DeprecationWarning")
+    def test():
+    ...
+  ```
+* `@pytest.mark.parametrize(...)`
+  Example:
+  ```python
+    @pytest.mark.parametrize("test_input,expected", [("3+5", 8), ("2+4", 6), ("6*9", 42)])
+    def test_eval(test_input, expected):
+        assert eval(test_input) == expected
+  ```
+  
+* `@pytest.mark.skip(*, reason=None)`
+
+* `@pytest.mark.skipIf(condition, * reason=None)`
+  Example:
+  ```python
+  import sys
+  
+  @pytest.mark.skipif(sys.version_info < (3, 7), reason="requires python3.7 or higher")
+  def test_function():
+    ...
+  ```
+
+* `@pytest.mark.usefixtures(*names)`
+
+* `@pytest.mark.xfail(condition=None, *, reason=None, raises=None, run=True, strict=False)`
+
+Pytest also provides the option to define your own marks, 
+
+
+
 
 <div align="center">
 <a href="https://github.com/lvittor/tdd-with-python/wiki/unittest-the-python-builtin-library-for-unit-testing">

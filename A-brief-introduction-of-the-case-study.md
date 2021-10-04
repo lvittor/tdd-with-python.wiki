@@ -1,5 +1,3 @@
-# A brief introduction of the case study
-
 In this chapter, we will work with a set of classes that represent geometric figures. The only purpose of this is didactic, since we will focus on the technologies to carry out tests, following the **TDD** methodology.
 
 At the end of the iterations proposed by **TDD**, our class diagram would look something like this:

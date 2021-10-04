@@ -1,5 +1,3 @@
-# Pytest vs Unittest
-
 When comparing **unittest** vs **pytest**, the community recommends pytest for most people. The most important reason people chose **pytest** is:
 
 > *The idioms that pytest first introduced brought a change in the Python community because they made it possible for test suites to be written in a very compact style, or at least far more compact than was ever possible before.*

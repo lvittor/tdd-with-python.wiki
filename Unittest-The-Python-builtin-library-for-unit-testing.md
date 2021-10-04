@@ -1,5 +1,3 @@
-# Unittest: The Python builtin library for unit testing
-
 The [unittest](https://docs.python.org/3/library/unittest.html) unit testing framework was originally inspired by [JUnit](https://junit.org/junit5/docs/current/user-guide/) and has a similar flavor as major unit testing frameworks in other languages.
 
 ## The four pillars of unittest

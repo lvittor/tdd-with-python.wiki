@@ -1,5 +1,3 @@
-# Anatomy of a test
-
 In the simplest terms, a test is meant to look at the result of a particular behavior, and make sure that result aligns with what you would expect.
 
 ## The four steps of a test (AAAC)
