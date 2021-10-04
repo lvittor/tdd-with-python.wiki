@@ -8,8 +8,6 @@ The objective of this wiki is to easily get up to speed with **TDD** and learn h
 
 # Contents
 
-## [[Home]]
-
 ## Introduction
 
 * [[Anatomy of a test]]
