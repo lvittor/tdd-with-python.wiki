@@ -9,15 +9,15 @@
 
 * [[A brief introduction of the case study]]
 
-#### Unittest
+### Unittest
 
 * [[Unittest The Python builtin library for unit testing]]
 
-#### Pytest
+### Pytest
 
-#### Pytest vs Unittest
+### Pytest vs Unittest
 
 * [[Pytest vs Unittest]]
 
-#### Other libraries
+### Other libraries
 
