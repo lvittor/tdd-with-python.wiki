@@ -323,6 +323,21 @@ For a list of all the command-line options: <!-- Podriamos remplazar esto por "*
 Just like with unittest, we should follow all steps mentioned in [Test Driven Development (TDD) fundamentals](https://github.com/lvittor/tdd-with-python/wiki/Test-Driven-Development-(TDD)-fundamentals), but in order not to repeat the already explained method, we'll jump right into the end result.
 
 ```python
+# Point.py
+
+class Point:
+    def __init__(self, x: float, y: float):
+        self.x = x
+        self.y = y
+
+    def get_x(self) -> float:
+        return self.x
+    
+    def get_y(self) -> float:
+        return self.y
+```
+
+```python
 # test_point.py
 
 import pytest
@@ -339,21 +354,6 @@ def test_get_x(setup):
 
 def test_get_y(setup):
     assert setup.get_y() == 4.0
-```
-
-```python
-# Point.py
-
-class Point:
-    def __init__(self, x: float, y: float):
-        self.x = x
-        self.y = y
-
-    def get_x(self) -> float:
-        return self.x
-    
-    def get_y(self) -> float:
-        return self.y
 ```
 
 We can test these using the pytest command:
